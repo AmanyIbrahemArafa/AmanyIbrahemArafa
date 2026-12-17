@@ -16,3 +16,14 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanyIbrahemArafa&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
+
+
+<div align="center">
+
+### 📊 E-Commerce Backend Presentation
+
+[🔗 مستودع المشروع e-commerce-backend](https://github.com/AmanyIbrahemArafa/e-commerce-backend) &nbsp;|&nbsp; [🧪 فرع الاختبارات والتقارير feature/track-11-testing](https://github.com/AmanyIbrahemArafa/e-commerce-backend/tree/feature/track-11-testing)
+
+**Role:** Track 05 (Products & Reviews) • Track 11 (QA, Integration Testing & Code Reviews)
+
+</div>
